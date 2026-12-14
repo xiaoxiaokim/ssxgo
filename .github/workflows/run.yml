@@ -1,0 +1,19 @@
+name: Run Go Program
+
+on:
+  workflow_dispatch:
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set execute permission
+        run: chmod +x ./myapp1.0
+
+      - name: Run Go program
+        run: ./myapp1.0

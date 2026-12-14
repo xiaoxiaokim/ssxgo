@@ -1,0 +1,20 @@
+
+<p class="detailPic">
+<img alt="英语课代表哭着说“别吵”英文怎么表达？" decoding="async" fetchpriority="high" height="405" src="http://n.sinaimg.cn/photo/1_img/upload/2b0c102b/88/w1024h664/20180426/csKg-fztkpin4615217.jpg" width="640"/>
+</p>
+<p>“英语课代表哭着说‘别吵’”可以表达为“The English class representative said through tears, ‘Please be quiet.’”其中，class representative指班级课代表，said through tears表示“含着眼泪说”或“哭着说”，please be quiet则是较礼貌、自然的“请安静”。如果上下文已经说明这是英语课，可以简化为“The class representative said through tears, ‘Please be quiet.’”</p>
+<p>如果想突出课代表当时正在哭，可以说“The English class representative was crying as they said, ‘Please be quiet.’”这里用they指代性别不明确的人；知道对方性别时，也可以换成he或she。若只是形容声音带着哭腔，而不确定对方是否真的流泪，可以说“The class representative said in a tearful voice, ‘Please be quiet.’”这比直接用crying更准确。</p>
+<p>“别吵”也要根据语气选择译法。课堂上提醒同学停止说话，用“Please be quiet”最稳妥；需要强调“别制造噪声”，可以说“Please stop making so much noise”；同学之间比较随意地制止喧闹，则可以说“Can you guys keep it down?”如果原句带有不耐烦或命令意味，也可用“Be quiet”，但这听起来更强硬。翻译时先判断说话场景和语气，再决定是否保留please，以及采用crying、through tears还是in a tearful voice。</p>
+<p>可以说：<strong>The English class rep said through tears, “Could you all please keep it down?”</strong> 这句话保留了“英语课代表”和“哭着说”的信息，同时用 <em>keep it down</em> 表达教室里“请小声一点、别吵了”，语气比直接命令更自然。</p>
+<h2>按语境选择更合适的说法</h2>
+<p>如果希望尽量贴近中文原句，可以译成 <strong>The English class representative said through tears, “Please stop talking.”</strong> 其中 <em>said through tears</em> 是“含着眼泪说”，<em>Please stop talking</em> 则明确表示不要继续说话。这种译法清楚、稳妥，适合课堂对话或一般叙述。</p>
+<p>如果这句话要突出课代表忍不住哭了，可以说：<strong>The student in charge of English class burst into tears and said, “Could you all please be quiet?”</strong> <em>burst into tears</em> 表示“突然哭起来”，比单纯的 <em>crying</em> 更有情节感；<em>Could you all please be quiet?</em> 是礼貌地让一群人安静下来。</p>
+<p>要写得更口语、带一点无奈或戏剧效果，也可以用：<strong>Our English class rep started crying and said, “Can you guys stop talking?”</strong> <em>our</em> 带出“我们班的”，<em>started crying</em> 比 <em>burst into tears</em> 稍平实；<em>you guys</em> 偏日常口语，适合朋友间讲述，不适合正式作文。</p>
+<h2>“英语课代表”和“别吵”怎么对应</h2>
+<p><strong>English class representative</strong> 是“英语课代表”较直观的译法，但英语国家的学校未必有完全对应的职务。若读者不了解中国学校的分工，可写 <em>the student in charge of English class</em>，意思是“负责英语课相关事务的学生”。如果上下文已说明是班上的英语课代表，也可以简写为 <em>the English class rep</em>。</p>
+<p>不要轻易把“课代表”译成 <em>class monitor</em>。这个说法通常指班长或负责管理班级的学生，和负责某一科的课代表不完全相同。若原句实际上说的是英语老师，应改为 <strong>The English teacher said through tears, “Please stop talking.”</strong>，不能因为后半句相同，就把人物身份混为一谈。</p>
+<p>“别吵”也不只有一种译法。教室里有人讲话、声音太大时，<em>Could you keep it down?</em> 或 <em>Please be quiet.</em> 都很自然。想强调“别再说话”，用 <em>Please stop talking.</em> 更直接；如果是多人同时吵闹，也可以说 <em>Could you all keep it down?</em>。单独说 <em>Don’t make noise</em> 虽然能表达“不要制造噪音”，但在日常课堂提醒里通常不如前几种说法自然。</p>
+<h2>“哭着说”不必直译成一个词</h2>
+<p><em>through tears</em> 常放在 <em>said</em> 后面，强调说话时眼里含泪，例如 <em>She said through tears, “Please be quiet.”</em> <em>tearfully</em> 是“含泪地、哭着”，可以写成 <em>She tearfully asked them to stop talking.</em>；不过它略显书面，叙述时不一定比 <em>said through tears</em> 顺口。</p>
+<p><em>crying</em> 可以描述说话时正在哭，如 <em>She said, crying, “Please stop talking.”</em>，但这种结构读起来稍显生硬。想让句子更流畅，通常可以把动作拆开：<em>She started crying and asked everyone to be quiet.</em> 如果原句的重点是她边哭边说具体的话，则保留引号会更清楚。</p>
+<p>因此，普通课堂场景优先选 <strong>The English class rep said through tears, “Could you all please keep it down?”</strong>；需要更正式或让不了解“课代表”的读者看懂时，可改用 <strong>the student in charge of English class</strong>。译文的关键是先确认说话者身份，再根据现场是“降低音量”还是“停止讲话”选择对应表达。</p>

@@ -1,0 +1,89 @@
+
+<p class="detailPic">
+<img alt="网站代码怎么写：页面结构、编写步骤与完整示例" decoding="async" fetchpriority="high" height="405" src="http://n.sinaimg.cn/news/transform/200/w600h400/20180419/W_Ey-fzihnep7409707.jpg" width="640"/>
+</p>
+<p>写一个基础网站，可以先用 HTML 搭出页面内容，再用 CSS 设置排版和颜色。把示例中的两个文件放在同一文件夹，用浏览器打开 HTML 文件，就能看到一个简单的静态网页；后续再按需要添加页面和交互。</p>
+<h2>先弄清网站代码各自负责什么</h2>
+<p>HTML 负责表达页面结构，例如标题、导航、正文和页脚；CSS 负责字体、间距、颜色以及不同屏幕下的布局。需要按钮响应、表单提交或读取数据时，通常还要加入 JavaScript，涉及账号、订单等数据时则可能需要服务器端程序。初学时先完成一个静态页面，比较容易看清每一部分的作用。</p>
+<p>开始写之前，先确定页面要呈现什么。比如个人介绍页可以安排“网站名称、导航、个人简介、联系方式”几个区块。内容顺序明确后，再选对应的 HTML 标签，不必一开始就使用复杂框架或制作许多文件。</p>
+<h2>示例：建立一个单页网站</h2>
+<p>下面是一个<strong>示例模板</strong>，不是某个真实网站的文件。新建名为 <code>index.html</code> 的文件，将 HTML 代码保存进去；其中的文字可以替换成自己的页面内容。</p>
+<pre><code>&amp;lt;!doctype html&amp;gt;
+&amp;lt;html lang="zh-CN"&amp;gt;
+&amp;lt;head&amp;gt;
+  &amp;lt;meta charset="utf-8"&amp;gt;
+  &amp;lt;meta name="viewport" content="width=device-width, initial-scale=1"&amp;gt;
+  &amp;lt;title&amp;gt;我的示例网站&amp;lt;/title&amp;gt;
+  &amp;lt;link rel="stylesheet" href="style.css"&amp;gt;
+&amp;lt;/head&amp;gt;
+&amp;lt;body&amp;gt;
+  &amp;lt;header&amp;gt;
+    &amp;lt;h1&amp;gt;我的小站&amp;lt;/h1&amp;gt;
+    &amp;lt;p&amp;gt;用一句话介绍这个页面。&amp;lt;/p&amp;gt;
+    &amp;lt;nav&amp;gt;&amp;lt;a href="#about"&amp;gt;页面介绍&amp;lt;/a&amp;gt;&amp;lt;/nav&amp;gt;
+  &amp;lt;/header&amp;gt;
+  &amp;lt;main&amp;gt;
+    &amp;lt;section id="about"&amp;gt;
+      &amp;lt;h2&amp;gt;页面介绍&amp;lt;/h2&amp;gt;
+      &amp;lt;p&amp;gt;在这里写主要内容，按主题分成清楚的小段。&amp;lt;/p&amp;gt;
+    &amp;lt;/section&amp;gt;
+    &amp;lt;section&amp;gt;
+      &amp;lt;h2&amp;gt;更多内容&amp;lt;/h2&amp;gt;
+      &amp;lt;p&amp;gt;可以放作品说明、服务介绍或其他信息。&amp;lt;/p&amp;gt;
+    &amp;lt;/section&amp;gt;
+  &amp;lt;/main&amp;gt;
+  &amp;lt;footer&amp;gt;&amp;lt;p&amp;gt;示例页面页脚&amp;lt;/p&amp;gt;&amp;lt;/footer&amp;gt;
+&amp;lt;/body&amp;gt;
+&amp;lt;/html&amp;gt;</code></pre>
+<p>再在同一文件夹中新建 <code>style.css</code>，放入下面的样式。HTML 通过 <code>link</code> 引用这个文件，因此文件名和保存位置要对应；如果改了 CSS 文件名，也要同步修改引用路径。</p>
+<pre><code>* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: #24303f;
+  background: #f3f6fa;
+  font-family: Arial, "Microsoft YaHei", sans-serif;
+  line-height: 1.7;
+}
+
+header, main, footer {
+  width: min(900px, 100%);
+  margin: 0 auto;
+  padding: 24px;
+}
+
+header {
+  background: #e5efff;
+}
+
+nav a {
+  color: #174ea6;
+}
+
+section {
+  margin: 16px 0;
+  padding: 20px;
+  background: #fff;
+  border-radius: 8px;
+}
+
+@media (max-width: 600px) {
+  header, main, footer {
+    padding: 16px;
+  }
+}</code></pre>
+<h2>按步骤修改，避免只改出外观却丢了结构</h2>
+<ol>
+<li><strong>先改标题和文案。</strong>把 <code>&lt;title&gt;</code> 中的示例名称换成页面标题，再修改 <code>h1</code>、段落和各区块标题。页面标题显示在浏览器标签上，<code>h1</code> 是页面主体的主标题，两者可以相近，但承担的位置不同。</li>
+<li><strong>再调整内容区块。</strong><code>header</code> 放站点介绍或导航，<code>main</code> 包含主要内容，<code>section</code> 用来划分主题，<code>footer</code> 放页脚信息。新增一块内容时，复制一个 <code>section</code> 并替换标题和正文即可；尽量让区块标题准确描述下面的内容。</li>
+<li><strong>最后调整样式。</strong>在 CSS 中修改颜色、留白和宽度。例如改动 <code>background</code> 会改变背景色，改动 <code>padding</code> 会调整内容与边缘的距离。示例中的媒体查询会在较窄屏幕下缩小内边距，避免手机页面显得拥挤。</li>
+</ol>
+<p>导航链接中的 <code>href="#about"</code> 与区块的 <code>id="about"</code> 相对应。点击“页面介绍”时，浏览器会定位到该区块。增加站内跳转时，链接里的名称必须与目标元素的 <code>id</code> 一致；若链接指向另一个页面，则需要填写那个页面文件的相对路径。</p>
+<h2>保存后怎么检查结果</h2>
+<p>确认 <code>index.html</code> 和 <code>style.css</code> 在同一目录，再用浏览器打开 <code>index.html</code>。如果内容出现但样式没有生效，先检查 CSS 文件名、目录位置和 <code>href</code> 路径；如果改完代码页面没变化，保存文件后刷新浏览器，并确认编辑的是当前打开的那份文件。</p>
+<p>检查页面时，可以依次看标题和段落是否完整、导航是否能跳到对应区块、手机窗口下文字是否超出屏幕。修改一项后就刷新查看，出现问题更容易定位到刚改的代码。代码中的标签要成对闭合，例如 <code>&lt;section&gt;</code> 对应 <code>&lt;/section&gt;</code>；遗漏闭合标签可能让后续内容被浏览器按意外结构显示。</p>
+<h2>什么时候需要更多代码</h2>
+<p>上面的模板适合展示文字和基础导航，不会自动保存用户输入，也不能处理登录或付款。若要做表单，除了页面上的输入框，还需要明确数据提交到哪里、由什么程序接收；若要发布多页内容，可以分别创建 HTML 文件，并把导航链接指向对应页面。先完成静态页面，再按具体功能补充 JavaScript 或后端服务，结构会更清楚，也更容易维护。</p>
+<p>因此，网站代码的入门写法可以概括为：先用 HTML 安排内容，再用 CSS 完成样式，保存后在浏览器检查。示例中的文件结构和区块可以直接作为起点，但实际功能仍要根据网站用途逐步添加。</p>

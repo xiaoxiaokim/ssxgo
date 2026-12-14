@@ -1,0 +1,42 @@
+
+<p class="detailPic">
+<img alt="网站代码如何运行：准备文件、选择启动方式并预览页面" decoding="async" fetchpriority="high" height="405" src="http://n.sinaimg.cn/news/transform/200/w600h400/20181103/wahd-hnknmqw1692274.jpg" width="640"/>
+</p>
+<p>网站代码怎么运行，先看它属于哪一类：单个 HTML、CSS、JavaScript 页面通常可直接用浏览器打开；含有模块加载、接口请求或前端构建工具的项目，通常要启动本地开发服务器；涉及 Python、Node.js 等后端代码的网站，则还需要运行对应的服务端程序。下面从准备文件到确认页面效果说明具体操作。</p>
+<h2>先准备一个最简单的网页</h2>
+<p>如果只是想看一段网页代码能否显示，准备一个纯文本编辑器和浏览器即可。新建文件时，将网页结构、样式和交互写在同一个 HTML 文件里，保存后就能直接预览。注意文件扩展名应是 <code>.html</code>，不要误存为 <code>.txt</code>。</p>
+<pre><code>&lt;!doctype html&gt;
+&lt;html lang='zh-CN'&gt;
+&lt;meta charset='utf-8'&gt;
+&lt;title&gt;运行测试&lt;/title&gt;
+&lt;h1&gt;页面已打开&lt;/h1&gt;
+&lt;button id='run'&gt;点我&lt;/button&gt;
+&lt;p id='result'&gt;等待操作&lt;/p&gt;
+&lt;script&gt;
+document.querySelector('#run').onclick = () =&gt; {
+  document.querySelector('#result').textContent = 'JavaScript 已运行';
+};
+&lt;/script&gt;
+&lt;/html&gt;</code></pre>
+<p>把代码保存为 <code>index.html</code>，在文件管理器中双击，或右键选择浏览器打开。页面出现“页面已打开”后点击按钮，如果文字变成“JavaScript 已运行”，就说明 HTML 已渲染，按钮事件也已执行。修改文件后保存，再刷新浏览器，就能看到更新结果。</p>
+<h2>项目文件较多时，用本地服务器预览</h2>
+<p>真实项目通常会把页面、样式和脚本拆成多个文件，例如 <code>index.html</code>、<code>style.css</code> 和 <code>app.js</code>。先确认它们的相对位置与代码中的引用一致：如果 HTML 写着 <code>src='app.js'</code>，脚本文件就应位于相应目录。对只包含静态文件的项目，直接打开首页有时也可预览；但使用模块导入、读取本地数据或调用浏览器接口时，浏览器可能限制文件访问，这时应启动本地服务器。</p>
+<ol>
+<li>将项目解压到一个容易找到的文件夹，并确认首页文件或项目说明文件位于其中。</li>
+<li>在该文件夹打开终端。对于简单静态项目，若电脑已安装 Python，可运行 <code>python -m http.server 8000</code>；部分环境需要使用 <code>python3 -m http.server 8000</code>。</li>
+<li>保持终端窗口运行，在浏览器地址栏访问本机的 <code>localhost:8000</code>。若首页文件在子目录中，就进入对应目录；若首页不叫 <code>index.html</code>，则按实际文件名打开。</li>
+</ol>
+<p>看到网页后，修改源文件并刷新页面即可检查变化。结束预览时回到终端按 <code>Ctrl+C</code> 停止服务。此类命令只提供静态文件，不会自动执行 PHP、Python 或 Node.js 后端程序，也不会替项目安装依赖。</p>
+<h2>框架项目和后端代码要按项目要求启动</h2>
+<p>如果文件夹里有 <code>package.json</code>，通常表示项目使用 Node.js 生态工具。先确认已安装 Node.js，再在项目根目录按说明安装依赖，常见命令是 <code>npm install</code>。随后打开 <code>package.json</code> 查看 <code>scripts</code> 配置：例如存在 <code>dev</code> 脚本时，可运行 <code>npm run dev</code>；如果只有 <code>start</code>，则按项目定义运行 <code>npm start</code>。具体命令以项目配置为准，不要把所有项目都假定成同一种启动方式。</p>
+<p>命令成功后，终端一般会显示本地预览地址或端口信息，按提示在浏览器打开即可。不要关闭正在运行的终端，否则开发服务器会停止。若项目还提供后端服务，可能需要单独启动后端，并在配置中指定前端请求的接口地址；只打开前端页面时，界面可能出现，但登录、查询或提交数据等功能仍无法正常工作。</p>
+<p>Python、PHP、Node.js 等服务端代码也不能仅靠浏览器打开源文件来运行。需要先按项目要求安装运行环境及依赖，再启动对应后端服务；浏览器访问的是服务返回的网页或数据，而不是直接执行服务器源代码。若拿到的是完整项目，优先查看根目录的说明文件和启动脚本，避免猜命令或漏掉数据库等前置服务。</p>
+<h2>页面没显示时，按现象定位问题</h2>
+<ul>
+<li><strong>浏览器显示代码文字：</strong>检查文件是否保存成 <code>.html</code>，以及是否误用纯文本格式保存。</li>
+<li><strong>页面空白或样式丢失：</strong>检查浏览器开发者工具的控制台和网络面板，重点看文件路径、文件名大小写及加载失败的资源。</li>
+<li><strong>按钮无反应：</strong>确认脚本已加载，元素选择器与页面中的编号一致；查看控制台是否有 JavaScript 错误。</li>
+<li><strong>终端提示找不到命令或依赖：</strong>确认运行位置是项目根目录，并检查 Python、Node.js 等运行环境是否已安装；依赖安装失败时，记录完整报错再处理。</li>
+<li><strong>页面能打开但数据功能失败：</strong>检查后端是否启动、接口配置是否匹配，以及项目是否要求数据库或其他服务。</li>
+</ul>
+<p>因此，最短路径是：单文件网页保存为 HTML 后用浏览器打开；静态多文件项目需要时启动本地服务器；框架或后端项目则根据配置安装依赖并运行服务。先让页面成功显示，再用按钮、资源加载和接口结果逐项确认实际功能。</p>

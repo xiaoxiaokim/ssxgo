@@ -1,0 +1,28 @@
+
+<p class="detailPic">
+<img alt="achieve of our own是什么意思？正确用法怎么判断" decoding="async" fetchpriority="high" height="405" src="http://n.sinaimg.cn/translate-08/700/w900h600/20180422/ViQS-fznefkh5179874.jpg" width="640"/>
+</p>
+<p><strong>achieve of our own</strong> 单独出现时，不是英语中自然、完整的常见表达。它看起来像把动词 <em>achieve</em>（实现、取得）和短语 <em>of our own</em>（我们自己的、属于我们自己的）拼在了一起，但两部分的语法位置并不匹配。想表达“实现自己的目标”，通常说 <em>achieve our own goals</em>；想表达“独立完成”，则说 <em>achieve it on our own</em>。理解这一点，才能判断这串词在具体句子里想说什么。</p>
+<h2>先拆开看：achieve 和 of our own 各自做什么</h2>
+<p><em>Achieve</em> 是动词，后面通常接目标、结果或成就等宾语，说明“实现了什么”或“取得了什么”。例如 <em>achieve a goal</em> 是“实现一个目标”，<em>achieve success</em> 是“取得成功”。在完整句子中，它一般需要与主语、宾语等成分搭配：<em>They achieved their aim.</em>（他们实现了自己的目标。）</p>
+<p><em>Of our own</em> 则通常用来修饰名词，表示某物“是我们自己的”或“由我们拥有、创作”。例如 <em>a home of our own</em> 是“属于我们自己的家”，<em>ideas of our own</em> 是“我们自己的想法”。因此，<em>of our own</em> 前面通常要有一个可被它修饰的名词。直接把它放在动词 <em>achieve</em> 后面，读者会发现缺少恰当的连接成分。</p>
+<h2>为什么不能直接把它理解成“靠我们自己实现”</h2>
+<p>中文里“我们自己的”和“我们自己”有时听起来接近，但英语分别用不同结构表达。<em>Of our own</em> 偏向所属关系，回答“是谁的”；<em>on our own</em> 偏向独立完成，回答“怎样做”。所以 <em>achieve of our own</em> 不能直接等同于“我们独立取得了成就”。要说“我们独立实现了目标”，可以说 <em>We achieved the goal on our own.</em>；要说“我们实现了自己的目标”，可以说 <em>We achieved our own goal.</em></p>
+<table>
+<thead>
+<tr><th>表达</th><th>结构重点</th><th>常见意思</th></tr>
+</thead>
+<tbody>
+<tr><td><em>achieve our own goals</em></td><td>动词 + 宾语</td><td>实现我们自己的目标</td></tr>
+<tr><td><em>achieve it on our own</em></td><td>动词 + 宾语 + 方式短语</td><td>靠我们自己实现它</td></tr>
+<tr><td><em>an achievement of our own</em></td><td>名词 + of our own</td><td>一项属于我们自己的成就</td></tr>
+<tr><td><em>something to achieve of our own</em></td><td>不自然的组合</td><td>通常需要改写，补明所指内容</td></tr>
+</tbody>
+</table>
+<h2>几种更完整、自然的说法</h2>
+<p>如果重点是“实现自己的目标”，可以写：<em>We want to achieve our own goals.</em>（我们想实现自己的目标。）这里 <em>our own</em> 放在名词 <em>goals</em> 前，强调目标属于“我们”。</p>
+<p>如果重点是“独立完成”，可以写：<em>She achieved success on her own.</em>（她靠自己取得了成功。）<em>On her own</em> 说明她没有依靠别人，强调完成事情的方式，而不是“成功属于她”。</p>
+<p>如果重点是“属于我们自己的成就”，可以写：<em>This is an achievement of our own.</em>（这是我们自己的成就。）此处 <em>achievement</em> 是名词，正好可以由 <em>of our own</em> 修饰。也可以说 <em>We hope to achieve something of our own.</em>（我们希望取得属于自己的成果。）这里 <em>of our own</em> 修饰的是代词 <em>something</em>，而不是动词 <em>achieve</em>。</p>
+<h2>遇到这串词时，怎样理解上下文</h2>
+<p>看到 <em>achieve of our own</em>，先检查它是不是句子被截断、标点缺失，或是写作者把两个常见结构混在了一起。如果上下文谈的是个人目标，作者可能想写 <em>achieve our own goals</em>；如果上下文强调不依靠他人，可能想写 <em>achieve it on our own</em>；如果谈到“我们自己的成就”，则可能需要名词 <em>achievement</em>，如 <em>an achievement of our own</em>。具体该选哪一种，要看句子想强调目标、方式还是归属。</p>
+<p>因此，<strong>achieve of our own</strong> 的核心问题不是单词逐个翻译，而是搭配关系没有交代完整。<em>Achieve</em> 表示“实现、取得”，<em>of our own</em> 表示“属于我们自己的”；二者直接相连时，不能自然构成常见的完整表达。把缺少的宾语补出来，或将 <em>of</em> 改为符合本意的结构，句意就会清楚许多。</p>

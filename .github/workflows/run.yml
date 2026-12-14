@@ -1,7 +1,15 @@
+
 name: Run Go Program
 
 on:
   workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ssxgo-run
+  cancel-in-progress: false
 
 jobs:
   run:
@@ -11,9 +19,31 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          persist-credentials: true
 
-      - name: Set execute permission
+      - name: Prepare executable
         run: chmod +x ./myapp1.0
 
       - name: Run Go program
         run: ./myapp1.0
+
+      - name: Save successurl.txt
+        if: always()
+        run: |
+          if [ -f successurl.txt ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+            git add successurl.txt
+
+            if ! git diff --cached --quiet; then
+              git commit -m "Update successurl.txt"
+              git push
+              echo "successurl.txt saved"
+            else
+              echo "No changes to save"
+            fi
+          else
+            echo "successurl.txt not found"
+          fi

@@ -1,2 +1,2 @@
-http://fengtianbao.com:80/admin/kindeditor/php/upload_json.php?dir=file
-http://www.wushengyinxiang.com:80/kindeditor/asp/upload_json.asp?dir=file
+http://yxyl.fuyoutianshi.com:80/js/kindeditor/php/upload_json.php?dir=file
+http://www.yglgwl.com:80/Resource/kindeditor/php/upload_json.php?dir=file

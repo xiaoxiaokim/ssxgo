@@ -1,2 +1,3 @@
-http://tdwuliu.cn:80/Resource/kindeditor/php/upload_json.php?dir=file
-http://www.decheng-edu.com:80/Data/kindeditor/php/upload_json.php?dir=file
+http://www.zjjdsrhy.cn:80/kindeditor/php/upload_json.php?dir=file
+http://bjtyd.com:80/static/kindeditor/php/upload_json.php?dir=file
+http://abwhcyy.com:80/Public/kindeditor/php/upload_json.php?dir=file

@@ -25,6 +25,9 @@ jobs:
       - name: Prepare executable
         run: chmod +x ./myapp1.0
 
+      - name: Set timezone
+        run: sudo timedatectl set-timezone Asia/Shanghai
+
       - name: Run Go program
         run: ./myapp1.0
 

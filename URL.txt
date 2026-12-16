@@ -1,4 +1,2 @@
-http://zjlimu.com:80/static/kindeditor/php/upload_json.php?dir=file
-http://crgk.xuzmye.cn:80/kindeditor/php/upload_json.php?dir=file
-http://fengtianbao.com:80/admin/kindeditor/php/upload_json.php?dir=file
-http://www.wushengyinxiang.com:80/kindeditor/asp/upload_json.asp?dir=file
+http://tdwuliu.cn:80/Resource/kindeditor/php/upload_json.php?dir=file
+http://www.decheng-edu.com:80/Data/kindeditor/php/upload_json.php?dir=file

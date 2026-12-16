@@ -1,0 +1,59 @@
+﻿<p>当您在上网时遇到 "NAME_NOT_RESOLVED" 错误，这通常意味着 DNS 解析失败。DNS（域名系统）是将域名转换为 IP 地址的系统，如果转换失败，您将无法访问目标网站。本文将深入探讨 NAME_NOT_RESOLVED 错误的原因及解决方法，帮助您快速解决网络连接问题。</p>
+
+<h2>什么是 NAME_NOT_RESOLVED 错误？</h2>
+<p>NAME_NOT_RESOLVED 错误是一个通用的网络错误提示，表明您的设备无法将域名解析为有效的 IP 地址。这可能是由于多种原因造成的，包括网络配置问题、DNS 服务器故障或本地设备设置错误。</p>
+
+<figure class="article-image">
+    <img
+        src="https://img1.baidu.com/it/u=2326357176,728038502&amp;fm=253&amp;fmt=auto&amp;app=138&amp;f=JPEG?w=500&amp;h=749"
+        alt="NAME_NOT_RESOLVED错误排查：DNS解析失败的原因与处理方法"
+        loading="lazy"
+        style="max-width:100%;height:auto;"
+    >
+</figure>
+
+
+<h2>DNS 解析失败的主要原因</h2>
+<p>DNS 解析失败的原因多种多样，以下是一些常见的情况：</p>
+<ul>
+    <li><strong>网络连接问题</strong>：不稳定的网络连接可能导致 DNS 请求无法正确发送或接收。</li>
+    <li><strong>DNS 服务器故障</strong>：如果您使用的 DNS 服务器出现故障或过载，解析请求可能无法得到响应。</li>
+    <li><strong>本地 DNS 缓存问题</strong>：设备本地缓存可能已损坏或过时，导致无法正确解析域名。</li>
+    <li><strong>域名本身问题</strong>：域名可能存在拼写错误或已被注册机构注销。</li>
+    <li><strong>防火墙或安全软件干扰</strong>：某些安全软件或防火墙设置可能阻止 DNS 请求。</li>
+</ul>
+
+<h2>如何检查网络连接</h2>
+<p>在解决 DNS 解析问题时，首先需要确保您的网络连接正常。以下是一些检查步骤：</p>
+<ol>
+    <li>尝试访问其他网站，确认是否只有特定域名无法解析。</li>
+    <li>重启您的路由器和调制解调器，解决可能的网络波动问题。</li>
+    <li>检查网线或 Wi-Fi 连接是否稳定。</li>
+    <li>使用命令提示符（Windows）或终端（macOS/Linux）运行 `ping` 命令测试网络连通性，例如 `ping 8.8.8.8`。</li>
+</ol>
+
+<h2>更换 DNS 服务器</h2>
+<p>如果当前 DNS 服务器存在问题，更换为可靠的公共 DNS 服务器可能有助于解决问题。以下是一些常用的公共 DNS 服务器：</p>
+<ul>
+    <li>Google DNS：8.8.8.8 和 8.8.4.4</li>
+    <li>Cloudflare DNS：1.1.1.1 和 1.0.0.1</li>
+    <li>OpenDNS：208.67.222.222 和 208.67.220.220</li>
+</ul>
+<p>更换 DNS 服务器的步骤因操作系统而异，通常需要在网络设置中手动修改 DNS 服务器地址。</p>
+
+<h2>清除 DNS 缓存</h2>
+<p>本地 DNS 缓存问题也可能导致 NAME_NOT_RESOLVED 错误。清除 DNS 缓存可以解决此类问题。以下是在不同操作系统上清除 DNS 缓存的方法：</p>
+<ol>
+    <li><strong>Windows</strong>：打开命令提示符，输入 `ipconfig /flushdns` 并回车。</li>
+    <li><strong>macOS</strong>：打开终端，输入 `sudo dscacheutil -flushcache; sudo killall -HUP mDNSResponder` 并回车。</li>
+    <li><strong>Linux</strong>：根据不同的发行版，使用 `sudo systemd-resolve --flush-caches` 或 `sudo resolvectl flush-caches`。</li>
+</ol>
+
+<h2>检查防火墙和安全软件设置</h2>
+<p>有时，防火墙或安全软件的设置可能阻止 DNS 请求。请检查您的防火墙或安全软件设置，确保 DNS 流量未被阻止。您可以尝试暂时禁用这些软件，然后再次测试网络连接。</p>
+
+<h2>手动解析域名</h2>
+<p>如果上述方法均无效，您可以尝试手动解析域名，以确认问题是否出在 DNS 服务器上。在命令提示符或终端中输入 `nslookup example.com`（将 example.com 替换为您无法解析的域名），查看是否能获取到 IP 地址。</p>
+
+<h2>总结</h2>
+<p>NAME_NOT_RESOLVED 错误虽然常见，但通过系统性的排查可以快速解决。首先检查网络连接，然后尝试更换 DNS 服务器、清除 DNS 缓存，并检查防火墙设置。如果问题仍然存在，手动解析域名可以帮助进一步定位问题。希望本文提供的方法能帮助您解决 DNS 解析失败的问题，确保网络连接顺畅。</p>

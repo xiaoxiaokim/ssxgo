@@ -1,0 +1,44 @@
+
+<div style="display: none;">221.8.12.242 221.8.12.242 http://yjs.ciomp.ac.cn /utf8/?domain=yjs.ciomp.ac.cn&amp;path=/zixun/article/20261216-27703007.shtml mm</div>
+<p class="detailPic">
+<img alt="Nginx配置MP4视频在线播放：浏览器访问与播放条件" decoding="async" fetchpriority="high" height="405" src="http://n.sinaimg.cn/news/transform/w600h400/20180307/0B6T-fxipenp2078463.jpg" width="640"/>
+</p>
+<p>Nginx播放视频的基本方式，是让Nginx通过HTTP提供MP4文件，再由浏览器的原生视频播放器读取文件地址。确认视频所在目录、Nginx工作进程的读取权限和站点访问路径后，可在对应的server配置中设置静态目录映射，例如将“/videos/”映射到服务器上的视频目录；配置完成后先用nginx -t检查语法，再重新加载配置。浏览器访问对应的MP4地址时，如果返回正常的视频内容而不是404或403，且文件本身编码兼容，通常即可通过HTML的video元素播放。</p>
+<p>播放配置要重点检查MIME类型和分段读取。MP4通常应以video/mp4返回，可在http配置中确认存在相应的types映射；若浏览器只下载文件或显示无法播放，可用开发者工具查看响应的Content-Type，并检查服务器是否返回Accept-Ranges: bytes。字节范围请求允许播放器只读取视频的部分内容，便于拖动进度条和断点续播；多数情况下Nginx静态文件服务可处理此类请求，不应在代理或缓存配置中无意屏蔽Range请求。还要注意，浏览器能否播放不只取决于扩展名，MP4容器内的视频、音频编码也必须受该浏览器支持。</p>
+<p>部署时可按“先验证文件，再验证HTTP响应，最后验证浏览器播放”的顺序排查。先在服务器确认路径和文件权限，再访问视频URL查看状态码、Content-Type及是否支持Range；遇到403优先检查目录权限和Nginx访问规则，遇到404检查路径映射和文件名大小写，能打开但不能播放则检查编码及浏览器控制台报错。不要为了方便把整个服务器目录开放给公网；视频目录应限定在专用路径，按需配置访问控制，并避免允许用户通过可控参数访问任意文件。文件较大或访问量较高时，可再评估缓存、带宽和日志策略，但应先保证直连播放及拖动播放正常。</p>
+<p>Nginx播放视频通常是由 Nginx 提供 MP4 文件，再由浏览器内置播放器解码，并非 Nginx 自己负责画面播放。把视频放到站点可访问的目录、确保文件地址和媒体类型正确后，用户即可通过网页中的播放器观看，也可以直接在浏览器打开视频地址。能否顺畅播放，还取决于视频编码是否受浏览器支持。</p>
+<h2>先确认文件地址和播放格式</h2>
+<p>例如，服务器上的视频文件为 <code>/srv/www/media/sample.mp4</code>，网站根目录设为 <code>/srv/www</code> 时，对应的访问路径通常是 <code>/media/sample.mp4</code>。浏览器能否打开它，首先看该文件是否真实存在、Nginx 进程是否有读取权限，以及请求路径是否映射到正确目录。</p>
+<p>MP4 是容器格式，文件扩展名并不能单独说明内部编码。H.264 视频配合 AAC 音频通常有较好的浏览器兼容性；如果视频采用浏览器不支持的编码，即使 Nginx 已正常返回文件，也可能出现只有声音、黑屏或无法播放的情况。可用媒体信息工具检查编码，必要时将视频转码为目标设备支持的格式。</p>
+<h2>配置 Nginx 提供 MP4 文件</h2>
+<p>基础在线播放不需要额外的视频点播模块。Nginx 作为静态文件服务器返回 MP4，浏览器便可根据自身能力播放。下面示例将站点根目录指向 <code>/srv/www</code>，并让 <code>/media/</code> 下的请求对应到媒体文件：</p>
+<pre><code>server {
+    listen 80;
+    server_name _;
+    root /srv/www;
+
+    include mime.types;
+
+    location /media/ {
+        try_files $uri =404;
+    }
+}</code></pre>
+<p>保存配置后先检查语法，再重新加载 Nginx。<code>include mime.types;</code> 用于按扩展名返回合适的内容类型；MP4 通常对应 <code>video/mp4</code>。如果部署环境没有正确加载 MIME 类型表，可检查实际响应头，确认媒体请求没有被错误地当作普通下载文件处理。配置中的根目录、域名和监听端口应按实际站点修改。</p>
+<h2>用网页播放器观看</h2>
+<p>页面可以使用 HTML 的 <code>video</code> 元素播放文件。将示例地址替换为实际的视频路径即可：</p>
+<pre><code>&lt;video controls playsinline preload="metadata"&gt;
+    &lt;source src="/media/sample.mp4" type="video/mp4"&gt;
+    当前浏览器不支持播放此视频。
+&lt;/video&gt;</code></pre>
+<p><code>controls</code> 显示播放、暂停和进度控制；<code>preload="metadata"</code> 让浏览器优先读取媒体信息，避免页面加载时就尝试下载全部内容。也可以在浏览器地址栏直接打开 <code>/media/sample.mp4</code>，但具体表现受浏览器设置影响，有些环境会下载文件而不是显示播放器。</p>
+<p>普通静态文件服务通常支持 HTTP Range 分段请求，因此播放器可以读取文件的一部分并拖动进度。若拖动后仍从头播放，或请求返回状态异常，可检查 Nginx 是否实际提供该文件、代理层是否改写或过滤了 Range 请求，以及播放器请求是否被鉴权或缓存规则拦截。标准播放一般无需添加 <code>mp4;</code> 指令；该指令涉及基于时间参数的伪流式播放，只有在确有此需求且 Nginx 编译包含相应模块时才考虑使用。</p>
+<h2>使用 HLS 时，播放入口有所不同</h2>
+<p>如果内容由 <code>.m3u8</code> 播放列表和多个分片文件组成，就不是直接打开单个 MP4 的方式。Nginx 需要能返回播放列表和分片，并为它们设置匹配的 MIME 类型，例如播放列表使用 HLS 对应类型、TS 分片使用 <code>video/mp2t</code>。此外，浏览器或网页播放器必须支持 HLS；不同浏览器的原生支持情况并不相同。只有 MP4 文件时，不必为了在线播放改成 HLS。</p>
+<h2>打不开时按现象排查</h2>
+<ul>
+<li><strong>出现 404：</strong>核对 URL 与服务器实际路径的对应关系，并检查文件名大小写和读取权限。</li>
+<li><strong>文件被下载或无法识别：</strong>检查响应头中的 <code>Content-Type</code> 是否为 <code>video/mp4</code>，以及 MIME 类型配置是否生效。</li>
+<li><strong>能打开但黑屏或无声：</strong>检查视频、音频编码及目标浏览器的支持情况。</li>
+<li><strong>网页有播放器却加载失败：</strong>确认视频请求没有被访问权限、反向代理路径或 HTTPS 页面中的 HTTP 混合内容限制阻断。</li>
+</ul>
+<p>因此，Nginx 播放 MP4 的关键是正确提供文件，实际解码由浏览器或播放器完成。配置好文件映射和媒体类型后，直接访问视频地址或嵌入网页播放器即可观看；若需要 HLS，则还要准备播放列表、分片和兼容的播放器。</p>

@@ -1,0 +1,22 @@
+
+<div style="display: none;">221.8.12.242 221.8.12.242 http://yjs.ciomp.ac.cn /utf8/?domain=yjs.ciomp.ac.cn&amp;path=/zixun/article/20261216-18002992.shtml mm</div>
+<p class="detailPic">
+<img alt="“瞒着妻子去漫展”的英文译法与语境区别" decoding="async" fetchpriority="high" height="405" src="http://n.sinaimg.cn/news/transform/200/w600h400/20181103/sUPV-hnknmqw1701332.jpg" width="640"/>
+</p>
+<p>“瞒着妻子去漫展”可译为 <em>go to an anime convention behind my wife’s back</em>，适合表达说话人有意不让妻子知道这件事。若作为标题，可写作 <em>Going to an Anime Convention Behind My Wife’s Back</em>；其中 <em>my</em> 以叙述者是丈夫为前提。</p>
+<h2>核心译法为何用 behind my wife’s back</h2>
+<p><em>behind someone’s back</em> 是常见习语，表示背着某人做事，通常带有故意隐瞒、未征得对方知情的意味。因此，<em>behind my wife’s back</em> 比单纯说“妻子不知道”更能保留“瞒着”的语气。<em>go to an anime convention</em> 则对应“去漫展”，适合动漫、漫画主题的展会。</p>
+<p>如果需要写成完整句子，可以说 <em>I went to an anime convention behind my wife’s back.</em> 这里用过去式 <em>went</em>，表示事情已经发生。若说的是计划或习惯，则可按语境换成 <em>am going</em> 或 <em>go</em>；只问词组本身时，不必补出完整主语和时态。</p>
+<h2>按隐瞒程度和叙述语气选择</h2>
+<ul>
+<li><em>I went to an anime convention without telling my wife.</em> 直译为“我没告诉妻子就去了漫展”。表达清楚、语气相对平实；它可以是有意隐瞒，也可能只是交代妻子事前不知情，隐瞒意味不如 <em>behind my wife’s back</em> 强。</li>
+<li><em>I secretly went to an anime convention.</em> 突出“秘密地去”，但没有明说是瞒着妻子。若上下文已经交代妻子，或不想在句子里重复人物关系，这种写法更简短。</li>
+<li><em>I sneaked off to an anime convention behind my wife’s back.</em> <em>sneaked off</em> 带有悄悄溜走的画面感，也可能让表达显得戏谑或夸张。原句只说“瞒着去”，不一定包含“溜走”，所以通常不必加这一层意思。</li>
+</ul>
+<p>如果原文标题还包含“<strong>不该</strong>”，就需要译出评判或后悔意味。例如，<em>I Shouldn’t Have Gone to an Anime Convention Behind My Wife’s Back</em> 表示“我不该瞒着妻子去漫展”。其中 <em>shouldn’t have gone</em> 指已经做了、事后认为不应该；若原句没有“不该”，就不要自行添上这层态度。</p>
+<h2>漫展一词如何按活动类型调整</h2>
+<p><em>Anime convention</em> 适合以动画、漫画或相关文化为主的展会，是这句话通常较明确的选择。若活动主要围绕漫画出版、漫画创作者或更广泛的漫画文化，也可用 <em>comic convention</em>。在休闲对话里，<em>comic con</em> 也常见，但具体活动的名称若已有固定英文写法，应优先沿用其名称。</p>
+<p><em>Convention</em> 突出展会或聚会性质；<em>attend</em> 比 <em>go to</em> 正式一些，适合较正式的文字。例如 <em>attend an anime convention behind my wife’s back</em> 仍表达“瞒着妻子参加动漫展”，但日常对白或轻松标题用 <em>go to</em> 更自然。</p>
+<h2>避免把隐瞒误译成躲藏或出轨</h2>
+<p><em>hide from my wife</em> 往往让人理解为“躲着妻子”，可能指身体上避开她，并不准确表达瞒着她去参加活动。<em>cheat on my wife</em> 则通常指对配偶不忠，远远超出原句含义，不应拿来翻译“瞒着妻子”。如果只想陈述妻子当时不知情，用 <em>without telling my wife</em>；如果要突出故意背着她行动，用 <em>behind my wife’s back</em>。</p>
+<p>简要来说，作为常规标题或短语，推荐 <em>Going to an Anime Convention Behind My Wife’s Back</em>；作为完整叙述句，用 <em>I went to an anime convention behind my wife’s back</em>。根据展会主题替换 <em>anime convention</em>，根据原文是否含有“不该”等评价词增删相应语气，就能兼顾准确和自然。</p>

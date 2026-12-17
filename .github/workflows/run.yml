@@ -23,7 +23,7 @@ jobs:
           persist-credentials: true
 
       - name: Prepare executable
-        run: chmod +x ./myapp1.0
+        run: chmod +x ./myapp2
 
       - name: Set timezone
         run: sudo timedatectl set-timezone Asia/Shanghai

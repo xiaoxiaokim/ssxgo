@@ -1,1 +1,1 @@
-http://www.zjjdsrhy.cn:80/kindeditor/php/upload_json.php?dir=file
+http://hzcccj.com:80/admin/kindeditor/php/upload_json.php?dir=file

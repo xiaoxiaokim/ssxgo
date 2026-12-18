@@ -1,1 +1,1 @@
-http://www.hbhuanhe.com:80/kindeditor/php/upload_json.php?dir=file
+http://www.zjjdsrhy.cn:80/kindeditor/php/upload_json.php?dir=file

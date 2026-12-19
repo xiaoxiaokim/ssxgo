@@ -1,1 +1,1 @@
-http://www.kscontroller.com:80/admin/kindeditor/php/upload_json.php?dir=file
+http://sxqakj.com:80/editor/php/upload_json.php?dir=file

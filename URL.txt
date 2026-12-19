@@ -1,1 +1,1 @@
-http://study.xinhan100.com:80/kindeditor/php/upload_json.php?dir=file
+http://www.hzmt001.com:80/kindeditor/php/upload_json.php?dir=file

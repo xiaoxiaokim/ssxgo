@@ -1,1 +1,1 @@
-http://www.tswmgy.com:80/Public/kindeditor/php/upload_json.php?dir=file
+http://www.cflpump.com:80/editor/php/upload_json.php?dir=file

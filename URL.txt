@@ -1,1 +1,1 @@
-http://www.tjapk.com:80/kindeditor/php/upload_json.php?dir=file
+http://breaker7.com:80/include/kindeditor/php/upload_json.php?dir=file

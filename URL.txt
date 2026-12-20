@@ -1,1 +1,1 @@
-http://breaker7.com:80/include/kindeditor/php/upload_json.php?dir=file
+http://www.autmotion.com:80/Public/kindeditor/php/upload_json.php?dir=file

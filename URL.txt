@@ -1,1 +1,1 @@
-http://study.xinhan100.com:80/kindeditor/php/upload_json.php?dir=file
+http://www.wmmagnet.com:80/Public/kindeditor/php/upload_json.php?dir=file

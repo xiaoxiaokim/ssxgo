@@ -1,1 +1,1 @@
-http://hktechhn.com:80/static/kindeditor/php/upload_json.php?dir=file
+http://www.sz-cjzp.com:80/kindeditor/php/upload_json.php?dir=file

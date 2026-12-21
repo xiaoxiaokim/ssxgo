@@ -1,1 +1,1 @@
-http://m.fjdzyyy.com:80/Resource/kindeditor/php/upload_json.php?dir=file
+http://guangjiaoyun.99view.com:80/static/kindeditor/php/upload_json.php?dir=file

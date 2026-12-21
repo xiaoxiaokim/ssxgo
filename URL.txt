@@ -1,1 +1,1 @@
-http://pfcax.com:80/includes/kindeditor/php/upload_json.php?dir=file
+http://m.pfcax.com:80/includes/kindeditor/php/upload_json.php?dir=file

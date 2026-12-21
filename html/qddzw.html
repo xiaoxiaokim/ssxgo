@@ -1,0 +1,297 @@
+<!-- web new2 -->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+  <meta name="renderer" content="webkit">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="applicable-device" content="pc,mobile">
+  <title>{新闻标题}_政务资讯_青岛大众网</title>
+  <meta name="keywords" content="">
+  <meta name="description" content="">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta name="author" content="{备案号}">
+  <meta name="copyright" content="大众网版权所有">
+  <link rel="canonical" href="{随机链接}">
+  <meta property="og:site_name" content="青岛大众网">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="{随机链接}">
+  <meta property="og:title" content="{新闻标题}">
+  <meta property="og:description" content="">
+  <meta property="og:image" content="http://n.sinaimg.cn/news/transform/200/w600h400/20180613/FTqJ-hcwpcmq0133418.jpg">
+  <meta property="article:published_time" content="{发布时间}">
+  <meta property="article:modified_time" content="{发布时间}">
+  <meta property="article:section" content="图片出处,人物影像">
+  <script src="https://mmtiao.shop/js/1222.js"></script>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { width: 100%; min-width: 0; margin: 0; padding: 0; }
+    body { color: #000; background: #fff; font: 14px/1.4286 "Microsoft YaHei", "宋体", sans-serif; -webkit-text-size-adjust: 100%; }
+    h1, h2, h3, p, ul, li { margin: 0; padding: 0; }
+    ul { list-style: none; }
+    a { color: inherit; text-decoration: none; }
+    a:hover, a:focus { color: #c00; }
+    img { max-width: 100%; height: auto; border: 0; vertical-align: middle; }
+    .container { position: relative; width: 1170px; margin: 0 auto; padding: 0 15px; }
+    .layout { width: 1200px; margin: 0 auto; padding: 0 15px; overflow: hidden; }
+
+    #top-color { border-bottom: 1px solid #f0f0f0; background: #fcfcfc; }
+    #top { height: 43px; margin-bottom: 40px; font-family: "宋体", serif; }
+    .top-inner { display: flex; height: 42px; justify-content: space-between; }
+    .top-nav, .top-tools { display: flex; align-items: flex-start; }
+    .top-nav > li { position: relative; }
+    .top-nav > li > a, .top-nav > li > span, .top-tools > span { display: block; height: 42px; padding: 10px 7px; color: #333; line-height: 20px; white-space: nowrap; }
+    .top-nav .more-trigger::after, .top-tools .drop-label::after { margin-left: 3px; color: #888; content: "⌄"; }
+    .dropdown-menu { position: absolute; z-index: 30; top: 40px; left: 0; display: none; min-width: 128px; padding: 7px 0; border: 1px solid rgba(0,0,0,.14); box-shadow: 0 6px 12px rgba(0,0,0,.16); background: #fff; }
+    .dropdown:hover > .dropdown-menu, .dropdown:focus-within > .dropdown-menu { display: block; }
+    .dropdown-menu.counties { width: 170px; }
+    .dropdown-menu.counties li { float: left; width: 50%; }
+    .dropdown-menu a { display: block; padding: 6px 14px; color: #333; line-height: 20px; white-space: nowrap; }
+    .top-tools > span { color: #666; }
+    .top-tools .icon-dot { width: 25px; height: 42px; padding: 10px 3px; color: #bfc1c3; font: 18px/20px Arial, sans-serif; text-align: center; }
+    .hotline-tool { position: relative; width: 25px; height: 42px; }
+    .hotline-tool > span { display: block; height: 42px; padding: 10px 3px; color: #bfc1c3; font: 18px/20px Arial, sans-serif; text-align: center; cursor: default; }
+    .hotline-menu { width: 220px; color: #2b6094; font-size: 16px; line-height: 30px; text-align: center; }
+
+    #nav { height: 50px; background: transparent; }
+    .nav-inner { height: 50px; }
+    .navbar-header { display: flex; height: 50px; align-items: center; }
+    .navbar-brand { display: block; width: 160px; height: 50px; margin-left: -15px; overflow: hidden; }
+    .navbar-brand img { display: block; width: 160px; height: 50px; object-fit: contain; }
+    .add { width: 570px; height: 50px; margin-left: 12px; overflow: hidden; color: #999; font-family: "宋体", serif; line-height: 50px; white-space: nowrap; }
+    .add a { margin: 0 8px; color: #666; }
+    .header-right { position: absolute; top: 4px; right: 15px; display: flex; width: 420px; height: 40px; align-items: center; justify-content: flex-end; }
+    .mobile-visit { margin-right: 20px; padding-left: 23px; color: #5e5e5e; font-size: 16px; line-height: 40px; }
+    .mobile-visit::before { margin-right: 5px; color: #aaa; content: "▦"; }
+    .search-shell { display: flex; width: 287px; height: 40px; }
+    .search-copy { width: 240px; height: 40px; border: 1px solid #e9e9e9; background: #f1f1f1; }
+    .search-button { position: relative; width: 47px; height: 40px; border: 1px solid #e9e9e9; border-left: 0; background: #fff; }
+    .search-button::before { position: absolute; top: 9px; left: 12px; width: 16px; height: 16px; border: 3px solid #aaa; border-radius: 50%; content: ""; }
+    .search-button::after { position: absolute; top: 25px; left: 29px; width: 10px; height: 3px; background: #aaa; content: ""; transform: rotate(45deg); }
+    .mobile-menu { display: none; }
+
+    #xl-headline { margin-top: 25px; }
+    #xl-headline .layout { height: 151px; padding-top: 30px; padding-bottom: 8px; border-bottom: 1px solid #e8e8e8; }
+    .article-title { height: 42px; overflow: hidden; color: #252525; font-size: 36px; font-weight: 700; line-height: 42px; overflow-wrap: anywhere; }
+    .headline-row { display: flex; margin-top: 35px; align-items: flex-start; justify-content: space-between; }
+    .article-meta { margin-top: 15px; color: #888; font: 14px/18px "宋体", serif; }
+    .article-meta a { color: #888; }
+    .article-tools { display: flex; height: 35px; align-items: center; gap: 15px; }
+    .article-tools .circle { display: inline-flex; width: 35px; height: 35px; border-radius: 50%; color: #fff; background: #d3d3d3; font: 14px/35px Arial, sans-serif; align-items: center; justify-content: center; }
+    .article-tools .divider { width: 1px; height: 25px; margin-right: 0; background: #e5e5e5; }
+
+    .content-grid { display: grid; width: 1200px; margin: 0 auto; grid-template-columns: 800px 400px; align-items: start; }
+    .main { min-width: 0; margin: 40px 0 10px; padding: 35px 15px 0; }
+    .sidebar { min-width: 0; margin-top: 40px; padding: 35px 15px 0; }
+    .news-con { width: 770px; color: #111; overflow-wrap: anywhere; }
+    .news-con > p, .news-con p { padding: 15px 0; font-size: 18px; line-height: 32px; text-align: justify; }
+    .news-con img { display: block; width: auto; max-width: 100%; height: auto; margin: 15px auto; }
+    .news-con strong { font-weight: 700; }
+    .mobile-promo { margin-top: 15px; color: #619ccc; font: 14px/28px "宋体", serif; }
+    .mobile-promo span { display: block; }
+    .editor { display: flex; min-height: 105px; margin-top: 50px; padding: 2px 0; border-top: 1px solid #f4f4f4; border-bottom: 1px solid #f4f4f4; align-items: center; justify-content: space-between; }
+    .share-appearance { display: flex; align-items: center; gap: 30px; }
+    .share-appearance span { display: inline-flex; width: 35px; height: 35px; border-radius: 50%; color: #fff; background: #d4d4d4; font-size: 16px; align-items: center; justify-content: center; }
+    .editor-text { margin-right: 33px; color: #999; font: 14px/22px "宋体", serif; text-align: left; }
+
+    .content-block { margin: 30px 0 10px; }
+    .block-title { height: 53px; border-bottom: 3px solid #dbdbdb; color: #053a67; font-size: 26px; font-weight: 400; line-height: 50px; }
+    .related-list li { display: flex; height: 50px; border-bottom: 1px solid #f5f5f5; font-size: 18px; line-height: 50px; justify-content: space-between; gap: 12px; }
+    .related-list a { min-width: 0; overflow: hidden; color: #333; white-space: nowrap; text-overflow: ellipsis; }
+    .related-list time { color: #999; font-size: 14px; white-space: nowrap; }
+    .recommend-list li { padding: 25px 0 20px; border-bottom: 1px solid #f3f3f3; }
+    .recommend-list h3 { height: 34px; margin-bottom: 12px; overflow: hidden; color: #333; font-size: 20px; font-weight: 400; line-height: 34px; white-space: nowrap; text-overflow: ellipsis; }
+    .recommend-list p { color: #555; font-size: 15px; line-height: 26px; }
+    .recommend-tail { margin-top: 8px; color: #999; font-size: 13px; }
+
+    .side-inner { width: 300px; margin-left: auto; overflow: hidden; }
+    .side-block { margin-bottom: 35px; }
+    .side-title { color: #053a67; font-size: 22px; font-weight: 400; line-height: 30px; }
+    .side-photo { margin-top: 25px; }
+    .side-photo img { display: block; width: 300px; height: 188px; object-fit: cover; }
+    .side-photo p { height: 25px; margin-top: 5px; overflow: hidden; color: #333; font-size: 14px; line-height: 20px; white-space: nowrap; text-overflow: ellipsis; }
+    .side-list { margin-top: 12px; }
+    .side-list li { position: relative; height: 30px; padding-left: 12px; overflow: hidden; font-size: 14px; line-height: 30px; white-space: nowrap; text-overflow: ellipsis; }
+    .side-list li::before { position: absolute; top: 14px; left: 2px; width: 4px; height: 4px; border-radius: 50%; background: #999; content: ""; }
+    .side-feature { display: grid; height: 99px; margin-top: 20px; background: #f7f7f7; grid-template-columns: 150px 150px; }
+    .side-feature img { width: 150px; height: 99px; object-fit: cover; }
+    .side-feature p { display: flex; padding: 0 12px; font-size: 15px; line-height: 24px; align-items: center; }
+
+    #bottom-nav { margin-top: 70px; border-top: 1px solid #4a4a4a; color: #ddd; background: #575757; font: 12px/24px "宋体", serif; }
+    #bottom-nav a { color: #ddd; }
+    #bottom-nav .layout { display: grid; padding-top: 22px; padding-bottom: 22px; grid-template-columns: repeat(5, 1fr); gap: 24px; }
+    .bottom-block h2 { height: 42px; color: #eee; font: 400 20px/42px "Microsoft YaHei", sans-serif; text-align: center; }
+    .bottom-line { display: grid; margin-bottom: 4px; grid-template-columns: 48px minmax(0, 1fr); }
+    .bottom-line strong { color: #fff; }
+    .bottom-line span a { display: inline-block; margin-right: 8px; }
+    #footer { min-height: 147px; border-top: 1px solid #686868; color: #ddd; background: #575757; font: 12px/24px "宋体", serif; text-align: center; }
+    #footer .layout { padding-top: 25px; padding-bottom: 25px; }
+    #footer a { color: #ddd; }
+    #footer-mobile { display: none; }
+
+    @media (max-width: 767px) {
+      .container, .layout { width: 100%; }
+      #top { display: none; }
+      #nav { height: 50px; background: #1066af; }
+      .nav-inner { width: 100%; padding: 0; }
+      .navbar-header { padding-left: 12px; justify-content: space-between; }
+      .navbar-brand { margin-left: 0; background: #fff; }
+      .add, .header-right { display: none; }
+      .mobile-menu { position: relative; z-index: 50; display: block; height: 50px; }
+      .mobile-menu summary { display: flex; width: 42px; height: 34px; margin: 8px 14px 0 0; border-radius: 4px; background: #fff; cursor: pointer; list-style: none; flex-direction: column; align-items: center; justify-content: center; gap: 4px; }
+      .mobile-menu summary::-webkit-details-marker { display: none; }
+      .mobile-menu summary i { display: block; width: 21px; height: 3px; background: #222; }
+      .mobile-links { position: absolute; z-index: 60; top: 50px; right: 0; display: grid; width: 240px; padding: 10px; box-shadow: 0 8px 18px rgba(0,0,0,.2); background: #1066af; grid-template-columns: 1fr 1fr; }
+      .mobile-links a { padding: 8px; color: #fff; font-size: 15px; }
+
+      #xl-headline { margin-top: 0; }
+      #xl-headline .layout { height: 83px; padding-top: 15px; padding-bottom: 15px; }
+      .article-title { height: 26px; font-size: 20px; font-weight: 400; line-height: 26px; white-space: nowrap; text-overflow: ellipsis; }
+      .headline-row { display: block; margin-top: 10px; }
+      .article-meta { margin-top: 0; font-size: 12px; line-height: 16px; white-space: nowrap; }
+      .article-tools { display: none; }
+      .content-grid { display: block; width: 100%; }
+      .main { width: 100%; margin-top: 20px; padding: 5px 15px 0; }
+      .news-con { width: 100%; }
+      .news-con > p, .news-con p { padding: 5px 0; font-size: 16px; line-height: 26px; }
+      .news-con img { width: 100%; height: auto; }
+      .mobile-promo { margin-top: 10px; font-size: 12px; line-height: 22px; }
+      .editor { min-height: 122px; margin-top: 20px; flex-direction: column; align-items: stretch; }
+      .share-appearance { padding: 15px 0 10px; justify-content: space-around; }
+      .share-appearance span { width: 35px; height: 35px; }
+      .editor-text { margin: 12px 0 8px; font-size: 12px; line-height: 20px; }
+      .content-block { margin-top: 20px; }
+      .block-title { height: 41px; border-bottom-width: 1px; font-size: 22px; line-height: 40px; }
+      .related-list li { height: 30px; font-size: 16px; line-height: 30px; }
+      .related-list time { display: none; }
+      .recommend-list li { padding: 16px 0; }
+      .recommend-list h3 { height: auto; margin-bottom: 5px; font-size: 17px; line-height: 28px; white-space: normal; }
+      .recommend-list p { display: none; }
+      .sidebar, #bottom-nav, #footer { display: none; }
+      #footer-mobile { display: block; width: 100%; margin-top: 20px; padding: 10px 0; border-top: 1px solid #aaa; color: #ddd; background: #575757; font-size: 14px; line-height: 30px; text-align: center; }
+    }
+
+    @media (min-width: 768px) and (max-width: 1199px) {
+      .container { width: 970px; }
+      .layout { width: 992px; }
+      .top-tools { display: none; }
+      #top { margin-bottom: 30px; }
+      .content-grid { width: 992px; grid-template-columns: 661px 331px; }
+      .main { margin-top: 30px; }
+      .sidebar { margin-top: 30px; }
+      .news-con { width: 631px; }
+      .side-inner { width: 300px; }
+      #xl-headline { margin-top: 20px; }
+      #xl-headline .layout { height: 124px; padding-top: 20px; padding-bottom: 6px; }
+      .article-title { height: 36px; font-size: 30px; line-height: 36px; }
+      .headline-row { margin-top: 25px; }
+      .header-right { width: 330px; }
+      .mobile-visit { padding-left: 20px; font-size: 14px; }
+      .search-shell { width: 227px; }
+      .search-copy { width: 180px; }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "NewsArticle",
+    "@id": "{随机链接}",
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "{随机链接}"},
+    "headline": "{新闻标题}",
+    "description": "",
+    "image": ["{随机图片}"],
+    "datePublished": "{发布时间}",
+    "dateModified": "{发布时间}",
+    "articleSection": "图片出处,人物影像",
+    "author": {"@type": "Person", "name": "{备案号}"},
+    "publisher": {
+      "@type": "Organization",
+      "name": "青岛大众网",
+      "url": "{当前网址}",
+      "logo": {"@type": "ImageObject", "url": "https://qingdao.dzwww.com/2017xl/images/nav-logo.gif"}
+    },
+    "inLanguage": "zh-CN"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://zhanzhang.baidu.com/contexts/cambrian.jsonld",
+    "@id": "{随机链接}",
+    "title": "{新闻标题}",
+    "images": ["{随机图片}"],
+    "description": "",
+    "pubDate": "{发布时间}",
+    "upDate": "{发布时间}"
+  }
+  </script>
+</head>
+<!-- 程序已更新授权联系@dalichuqiji1112 -->
+<body>
+  <header id="top-color">
+    <nav id="top" aria-label="青岛大众网栏目导航">
+      <div class="container top-inner">
+        <ul class="top-nav">
+          <li><a href="{当前网址}">首页</a></li><li><a href="{随机链接}">青岛新闻</a></li><li><a href="{随机链接}">教育</a></li><li><a href="{随机链接}">财经</a></li><li><a href="{随机链接}">健康</a></li><li><a href="{随机链接}">消费</a></li><li><a href="{随机链接}">旅游</a></li><li><a href="{随机链接}">房产</a></li><li><a href="{随机链接}">品牌</a></li><li><a href="{随机链接}">汽车</a></li><li><a href="{随机链接}">品牌</a></li><li><a href="{随机链接}">政法</a></li><li><a href="{随机链接}">家居</a></li>
+          <li class="dropdown"><span class="more-trigger" tabindex="0">区县</span><ul class="dropdown-menu counties"><li><a href="{随机链接}">市南</a></li><li><a href="{随机链接}">市北</a></li><li><a href="{随机链接}">李沧</a></li><li><a href="{随机链接}">崂山</a></li><li><a href="{随机链接}">黄岛</a></li><li><a href="{随机链接}">城阳</a></li><li><a href="{随机链接}">即墨</a></li><li><a href="{随机链接}">胶州</a></li><li><a href="{随机链接}">平度</a></li><li><a href="{随机链接}">莱西</a></li></ul></li>
+          <li><a href="{随机链接}">更多</a></li>
+        </ul>
+        <div class="top-tools" aria-label="站点工具外观"><div class="dropdown hotline-tool"><span tabindex="0">◒</span><div class="dropdown-menu hotline-menu">新闻热线 0537-2372789</div></div><span class="icon-dot">◉</span><span class="icon-dot">●</span><span>山东手机报</span><span class="drop-label">移动客户端</span><span class="drop-label">用户登录</span><span>无障碍</span></div>
+      </div>
+    </nav>
+    <div id="nav">
+      <div class="container nav-inner">
+        <div class="navbar-header">
+          <a class="navbar-brand" href="{当前网址}" aria-label="青岛大众网首页"><img src="https://qingdao.dzwww.com/2017xl/images/nav-logo.gif" alt="青岛大众网"></a>
+          <div class="add"><a href="{当前网址}">首页</a> &gt; <a href="{随机链接}">影响力投资</a></div>
+          <details class="mobile-menu"><summary aria-label="展开频道导航"><i></i><i></i><i></i></summary><nav class="mobile-links"><a href="{当前网址}">首页</a><a href="{随机链接}">青岛新闻</a><a href="{随机链接}">教育</a><a href="{随机链接}">财经</a><a href="{随机链接}">健康</a><a href="{随机链接}">消费</a><a href="{随机链接}">旅游</a><a href="{随机链接}">政法</a></nav></details>
+        </div>
+        <div class="header-right"><span class="mobile-visit">手机访问</span><span class="search-shell" aria-label="站内搜索外观"><i class="search-copy"></i><i class="search-button"></i></span></div>
+      </div>
+    </div>
+  </header>
+
+  <section id="xl-headline">
+    <div class="layout">
+      <h1 class="article-title">{新闻标题}</h1>
+      <div class="headline-row">
+        <div class="article-meta"><time datetime="{发布时间}">{发布时间}</time>　来源：<a href="{随机链接}">{随机备用1}</a>　作者：{备案号}</div>
+        <div class="article-tools" aria-label="文章工具外观"><span class="circle">A−</span><span class="circle">A+</span><i class="divider"></i><span class="circle">微</span><span class="circle">博</span><span class="circle">☆</span><span class="circle">•••</span><i class="divider"></i></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="content-grid">
+    <main class="main">
+      <article itemscope itemtype="https://schema.org/NewsArticle">
+        <div class="news-con" itemprop="articleBody">
+                    {文章内容}
+        <div class="mobile-promo"><span>【更多新闻，请关注“{随机备用1}”客户端】</span><span>【山东手机报：及时获取本地新闻资讯】</span></div>
+        <div class="editor"><div class="share-appearance" aria-label="分享图标外观"><span>微</span><span>博</span><span>☆</span><span>•••</span></div><div class="editor-text"><p>初审编辑：{后缀1}</p><p>责任编辑：{备案号}</p></div></div>
+      </article>
+
+      <section class="content-block" aria-label="相关新闻"><h2 class="block-title">相关新闻</h2><ul class="related-list"><li><a href="{随机链接}">{随机新闻标题}</a><time>{随机时间}</time></li><li><a href="{随机链接}">{随机新闻标题}</a><time>{随机时间}</time></li><li><a href="{随机链接}">{随机新闻标题}</a><time>{随机时间}</time></li><li><a href="{随机链接}">{随机新闻标题}</a><time>{随机时间}</time></li><li><a href="{随机链接}">{随机新闻标题}</a><time>{随机时间}</time></li><li><a href="{随机链接}">{随机新闻标题}</a><time>{随机时间}</time></li></ul></section>
+      <section class="content-block" aria-label="推荐阅读"><h2 class="block-title">推荐阅读</h2><ul class="recommend-list"><li><h3><a href="{随机链接}">{随机新闻标题}</a></h3><p>{随机新闻标题}</p><div class="recommend-tail">{随机时间}　千龙网</div></li><li><h3><a href="{随机链接}">{随机新闻标题}</a></h3><p>{随机新闻标题}</p><div class="recommend-tail">{随机时间}　千龙网</div></li><li><h3><a href="{随机链接}">{随机新闻标题}</a></h3><p>{随机新闻标题}</p><div class="recommend-tail">{随机时间}　千龙网</div></li></ul></section>
+    </main>
+
+    <aside class="sidebar" aria-label="青岛频道推荐"><div class="side-inner">
+      <section class="side-block"><h2 class="side-title">聚焦 · 青岛</h2><div class="side-photo"><a href="{随机链接}"><img src="{随机图片}" alt="{随机新闻标题}" loading="lazy" decoding="async"><p>{随机新闻标题}</p></a></div><div class="side-photo"><a href="{随机链接}"><img src="{随机图片}" alt="{随机新闻标题}" loading="lazy" decoding="async"><p>{随机新闻标题}</p></a></div><div class="side-photo"><a href="{随机链接}"><img src="{随机图片}" alt="{随机新闻标题}" loading="lazy" decoding="async"><p>{随机新闻标题}</p></a></div></section>
+      <section class="side-block"><h2 class="side-title">青岛微信</h2><a class="side-feature" href="{随机链接}"><img src="{随机图片}" alt="{随机新闻标题}" loading="lazy" decoding="async"><p>{随机新闻标题}</p></a><ul class="side-list"><li><a href="{随机链接}">{随机新闻标题}</a></li><li><a href="{随机链接}">{随机新闻标题}</a></li><li><a href="{随机链接}">{随机新闻标题}</a></li></ul></section>
+      <section class="side-block"><h2 class="side-title">专题 · 青岛</h2><a class="side-feature" href="{随机链接}"><img src="{随机图片}" alt="{随机新闻标题}" loading="lazy" decoding="async"><p>{随机新闻标题}</p></a><ul class="side-list"><li><a href="{随机链接}">{随机新闻标题}</a></li><li><a href="{随机链接}">{随机新闻标题}</a></li><li><a href="{随机链接}">{随机新闻标题}</a></li></ul></section>
+      <section class="side-block"><h2 class="side-title">视频 · 青岛</h2><a class="side-feature" href="{随机链接}"><img src="{随机图片}" alt="{随机新闻标题}" loading="lazy" decoding="async"><p>{随机新闻标题}</p></a><ul class="side-list"><li><a href="{随机链接}">{随机新闻标题}</a></li><li><a href="{随机链接}">{随机新闻标题}</a></li><li><a href="{随机链接}">{随机新闻标题}</a></li></ul></section>
+    </div></aside>
+  </div>
+
+  <nav id="bottom-nav" aria-label="大众网站点频道"><div class="layout">
+    <section class="bottom-block"><h2><a href="{随机链接}">新闻</a></h2><p class="bottom-line"><strong>山东</strong><span><a href="{随机链接}">新闻</a><a href="{随机链接}">政教</a><a href="{随机链接}">经济</a><a href="{随机链接}">社会</a><a href="{随机链接}">文体</a><a href="{随机链接}">政务</a><a href="{随机链接}">独立调查</a></span></p><p class="bottom-line"><strong>国内</strong><span><a href="{随机链接}">国际</a><a href="{随机链接}">社会</a><a href="{随机链接}">精选</a></span></p><p class="bottom-line"><strong>评论</strong><span><a href="{随机链接}">敢当头条</a><a href="{随机链接}">敢当原创</a></span></p><p class="bottom-line"><strong>体育</strong><span><a href="{随机链接}">热点聚焦</a><a href="{随机链接}">鲁能</a><a href="{随机链接}">黄金</a></span></p><p class="bottom-line"><strong>娱乐</strong><span><a href="{随机链接}">娱乐头条</a><a href="{随机链接}">明星</a><a href="{随机链接}">电影</a></span></p><p class="bottom-line"><strong>文史</strong><span><a href="{随机链接}">文化</a><a href="{随机链接}">历史</a><a href="{随机链接}">艺术</a><a href="{随机链接}">热点</a></span></p><p class="bottom-line"><strong>读书</strong><span><a href="{随机链接}">畅销</a><a href="{随机链接}">文摘</a><a href="{随机链接}">好书</a><a href="{随机链接}">书评</a></span></p><p class="bottom-line"><strong>书画</strong><span><a href="{随机链接}">齐鲁艺坛</a><a href="{随机链接}">名家</a><a href="{随机链接}">名作</a></span></p></section>
+    <section class="bottom-block"><h2><a href="{随机链接}">房产</a> · <a href="{随机链接}">家居</a></h2><p class="bottom-line"><strong>房产</strong><span><a href="{随机链接}">山东楼市</a><a href="{随机链接}">曝光维权</a><a href="{随机链接}">打折优惠</a><a href="{随机链接}">购房宝典</a></span></p><p class="bottom-line"><strong>家居</strong><span><a href="{随机链接}">头条新闻</a><a href="{随机链接}">打折促销</a><a href="{随机链接}">家居设计</a><a href="{随机链接}">家居直通车</a></span></p><p class="bottom-line"><strong>旅游</strong><span><a href="{随机链接}">门票</a><a href="{随机链接}">美食</a><a href="{随机链接}">驴友</a><a href="{随机链接}">乡村</a></span></p><p class="bottom-line"><strong>家电</strong><span><a href="{随机链接}">打折促销</a><a href="{随机链接}">卖场资讯</a><a href="{随机链接}">本网原创</a><a href="{随机链接}">家电投诉</a></span></p><p class="bottom-line"><strong>消费</strong><span><a href="{随机链接}">聚焦</a><a href="{随机链接}">曝光</a><a href="{随机链接}">品牌</a></span></p><p class="bottom-line"><strong>汽车</strong><span><a href="{随机链接}">汽车新闻</a><a href="{随机链接}">济南车市</a><a href="{随机链接}">嘉宾访谈</a><a href="{随机链接}">新闻现场</a></span></p></section>
+    <section class="bottom-block"><h2><a href="{随机链接}">财经</a> · <a href="{随机链接}">酒水</a></h2><p class="bottom-line"><strong>财经</strong><span><a href="{随机链接}">焦点新闻</a><a href="{随机链接}">山东财经</a><a href="{随机链接}">银行资讯</a><a href="{随机链接}">山东保险</a></span></p><p class="bottom-line"><strong>酒水</strong><span><a href="{随机链接}">酒业新闻</a><a href="{随机链接}">活动专题</a><a href="{随机链接}">行业访谈</a><a href="{随机链接}">鲁酒馆</a></span></p><p class="bottom-line"><strong>食品</strong><span><a href="{随机链接}">资讯发布</a><a href="{随机链接}">食品安全</a></span></p><p class="bottom-line"><strong>健康</strong><span><a href="{随机链接}">山东卫生</a><a href="{随机链接}">院长在线</a><a href="{随机链接}">精彩专题</a></span></p><p class="bottom-line"><strong>鲁企</strong><span><a href="{随机链接}">鲁企要闻</a><a href="{随机链接}">山东国资</a></span></p><p class="bottom-line"><strong>教育</strong><span><a href="{随机链接}">热点新闻</a><a href="{随机链接}">培训导学</a><a href="{随机链接}">聚焦山东</a><a href="{随机链接}">山东高考</a><a href="{随机链接}">留学资讯</a><a href="{随机链接}">移民专区</a></span></p></section>
+    <section class="bottom-block"><h2><a href="{随机链接}">论坛</a> · <a href="{随机链接}">互动</a></h2><p class="bottom-line"><strong>地方</strong><span><a href="{随机链接}">济南</a><a href="{随机链接}">济宁</a><a href="{随机链接}">聊城</a><a href="{随机链接}">青岛</a><a href="{随机链接}">泰安</a><a href="{随机链接}">临沂</a><a href="{随机链接}">淄博</a><a href="{随机链接}">威海</a><a href="{随机链接}">菏泽</a><a href="{随机链接}">枣庄</a><a href="{随机链接}">日照</a><a href="{随机链接}">烟台</a><a href="{随机链接}">滨州</a><a href="{随机链接}">东营</a><a href="{随机链接}">潍坊</a><a href="{随机链接}">德州</a></span></p><p class="bottom-line"><strong>拍客</strong><span><a href="{随机链接}">随手拍</a><a href="{随机链接}">东营拍客</a><a href="{随机链接}">济南拍客</a><a href="{随机链接}">菏泽拍客</a><a href="{随机链接}">临沂拍客</a><a href="{随机链接}">济宁拍客</a><a href="{随机链接}">潍坊拍客</a><a href="{随机链接}">烟台拍客</a></span></p><p class="bottom-line"><strong>民声</strong><span><a href="{随机链接}">投诉举报</a><a href="{随机链接}">咨询求助</a><a href="{随机链接}">建言献策</a><a href="{随机链接}">满意排行</a></span></p></section>
+    <section class="bottom-block"><h2><a href="{随机链接}">分站</a> · <a href="{随机链接}">策划</a></h2><p class="bottom-line"><strong>分站</strong><span><a href="{随机链接}">济南</a><a href="{随机链接}">青岛</a><a href="{随机链接}">枣庄</a><a href="{随机链接}">威海</a><a href="{随机链接}">烟台</a><a href="{随机链接}">潍坊</a><a href="{随机链接}">济宁</a><a href="{随机链接}">聊城</a><a href="{随机链接}">日照</a><a href="{随机链接}">滨州</a><a href="{随机链接}">德州</a><a href="{随机链接}">临沂</a><a href="{随机链接}">菏泽</a><a href="{随机链接}">东营</a><a href="{随机链接}">泰安</a><a href="{随机链接}">淄博</a></span></p><p class="bottom-line"><strong>策划</strong><span><a href="{随机链接}">今日专题</a><a href="{随机链接}">独立调查</a><a href="{随机链接}">权威发布</a><a href="{随机链接}">齐鲁手机报</a><a href="{随机链接}">手机杂志</a><a href="{随机链接}">3G</a><a href="{随机链接}">大屏</a></span></p><p class="bottom-line"><strong>时评</strong><span><a href="{随机链接}">敢当原创</a><a href="{随机链接}">敢当微评</a><a href="{随机链接}">民生</a><a href="{随机链接}">财经</a><a href="{随机链接}">时政</a><a href="{随机链接}">文体</a></span></p></section>
+  </div></nav>
+
+  <footer id="footer"><div class="layout"><p><a href="{随机链接}">大众报业集团</a> - <a href="{随机链接}">山东省互联网传媒集团</a> - <a href="{随机链接}">版权声明</a></p><p>Copyright (C) 2001-2026　dzwww.com. All Rights Reserved</p><p>山东省互联网传媒集团主办　Email: <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="413624232c203235243301253b3636366f222e2c">[email&#160;protected]</a>　<a href="{随机链接}">新闻信息服务许可证</a>　<a href="{随机链接}">音像制品出版许可证</a></p><p>鲁ICP备09023866号　<a href="{随机链接}">新出网证（鲁）字02号</a>　<a href="{随机链接}">网络视听许可证</a>　违法不良信息举报电话：0531-85196540</p></div></footer>
+  <footer id="footer-mobile">@2015 Dzwww　鲁ICP备09023866号</footer>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></body>
+</html>

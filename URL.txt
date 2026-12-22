@@ -1,1 +1,1 @@
-http://www.rixinte.com:80/editor/php/upload_json.php?dir=file
+http://www.autmotion.com:80/Public/kindeditor/php/upload_json.php?dir=file

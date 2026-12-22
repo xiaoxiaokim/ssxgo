@@ -1,1 +1,1 @@
-http://www.scicsi.com:80/include/kindeditor/php/upload_json.php?dir=file
+http://www.sjzljjn.com:80/plugins/kindeditor/php/upload_json.php?dir=file

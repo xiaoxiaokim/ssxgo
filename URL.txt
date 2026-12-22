@@ -1,1 +1,1 @@
-http://www.oupushiyuo.com:80/Resource/kindeditor/php/upload_json.php?dir=file
+http://www.scicsi.com:80/include/kindeditor/php/upload_json.php?dir=file

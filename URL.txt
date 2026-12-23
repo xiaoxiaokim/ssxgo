@@ -1,1 +1,1 @@
-http://www.szxinhexing.com:80/admin/editor/php/upload_json.php?dir=file
+http://www.xiangfengbag.com:80/editor/php/upload_json.php?dir=file

@@ -1,1 +1,1 @@
-http://www.yglgwl.com:80/Resource/kindeditor/php/upload_json.php?dir=file
+http://www.xfgg518.com:80/Public/kindeditor/php/upload_json.php?dir=file

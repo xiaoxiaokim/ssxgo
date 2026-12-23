@@ -1,1 +1,1 @@
-http://www.autmotion.com:80/Public/kindeditor/php/upload_json.php?dir=file
+http://zjaxsfc.com:80/kindeditor/asp/upload_json.asp?dir=file

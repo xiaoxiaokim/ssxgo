@@ -1,1 +1,1 @@
-http://www.guannantech.com:80/admin/kindeditor/asp/upload_json.asp?dir=file
+http://zhihua-ip.com:80/js/kindeditor/php/upload_json.php?dir=file

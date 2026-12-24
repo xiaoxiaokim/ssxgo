@@ -1,1 +1,1 @@
-http://xunyang.fuyoutianshi.com:80/js/kindeditor/php/upload_json.php?dir=file
+http://yingdegroup.com:80/static/kindeditor/php/upload_json.php?dir=file

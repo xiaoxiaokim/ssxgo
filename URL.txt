@@ -1,1 +1,1 @@
-http://ectn-cnca.com:80/kindeditor/php/upload_json.php?dir=file
+http://adv.guiqi365.com/Public/kindeditor/php/upload_json.php?dir=file

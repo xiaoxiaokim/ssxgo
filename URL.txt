@@ -1,1 +1,1 @@
-http://abwhcyy.com:80/Public/kindeditor/php/upload_json.php?dir=file
+http://lw.cnzsjt.com:80/js/kindeditor/php/upload_json.php?dir=file

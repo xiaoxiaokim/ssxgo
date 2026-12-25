@@ -1,1 +1,1 @@
-http://adv.guiqi365.com/Public/kindeditor/php/upload_json.php?dir=file
+http://www.rayla.cn:80/Resource/kindeditor/php/upload_json.php?dir=file

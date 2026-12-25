@@ -1,1 +1,1 @@
-http://ka.360815.com:80/Public/kindeditor/php/upload_json.php?dir=file
+http://ectn-cnca.com:80/kindeditor/php/upload_json.php?dir=file

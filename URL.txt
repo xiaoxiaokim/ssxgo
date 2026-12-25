@@ -1,1 +1,1 @@
-http://zjaxsfc.com:80/kindeditor/asp/upload_json.asp?dir=file
+http://adv.guiqi365.com/Public/kindeditor/php/upload_json.php?dir=file
